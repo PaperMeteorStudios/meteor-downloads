@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <addons>
-<addon id="repository.papermeteorstudios" name="Paper Meteor Studios Repository" version="1.0.0" provider-name="Paper Meteor Studios">
+<addon id="repository.papermeteorstudios" name="Paper Meteor Studios Repository" version="1.0.1" provider-name="Paper Meteor Studios">
   <extension point="xbmc.addon.repository">
-    <dir minversion="19.0.0">
+    <dir>
       <info>https://papermeteorstudios.github.io/meteor-downloads/addons.xml</info>
       <checksum>https://papermeteorstudios.github.io/meteor-downloads/addons.xml.checksum</checksum>
       <datadir>https://papermeteorstudios.github.io/meteor-downloads/packages/</datadir>

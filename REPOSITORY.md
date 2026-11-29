@@ -1,0 +1,13 @@
+# Native Kodi repository updates
+
+This repository is an opt-in device-test channel for Meteor, currently version 0.3.3. The private development repository remains private. Only Paper Meteor Studios packages are published.
+
+## One-time installation
+
+Add https://papermeteorstudios.github.io/meteor-downloads/ as a Kodi File Manager source. Install repository.papermeteorstudios-1.0.0.zip using Install from zip file. Then use Install from repository > Paper Meteor Studios Repository > Program add-ons > Meteor. For a previous ZIP-installed copy, open the Meteor add-on information screen and choose Versions/Update to select this repository (or use the next higher version if Kodi will not reinstall the same version). Preserve the existing profile; do not uninstall or clear data just to change update origin. Turn on Auto-update for Meteor and ensure Kodi's global update setting permits automatic installation. Kodi 19 and later are targeted; runtime repository acceptance not yet verified.
+
+## Publication contract
+
+For each deliberately published preview, retain the add-on ID script.meteor.tv, increment its version, and validate the archive. Put the exact ZIP under packages/script.meteor.tv/script.meteor.tv-VERSION.zip and optionally at the root for manual rollback. Use the exact addon.xml extracted from the ZIP as the Meteor entry in addons.xml, retaining the repository entry. Update addons.xml.checksum whenever the index changes (the current marker is the Git blob SHA of addons.xml, not a ZIP signature; Kodi compares this marker to detect changes). Publish all files in one Git commit; wait for Pages deployment and verify HTTPS endpoints. Do not advertise intermediate commits or failed builds. Keep earlier ZIPs available for manual rollback but list only the latest intended version in the index.
+
+GitHub Pages is used over HTTPS. The repository does not require a paid service or separate update daemon. Kodi controls update check timing; no immediate delivery is guaranteed. Package-specific HTTP hash headers are disabled because Pages does not guarantee them. The repository does not implement cryptographic package signing. Existing device-test builds have archive-integrity checks but not a passing full regression run or complete Kodi runtime acceptance. This is not a stable production channel.

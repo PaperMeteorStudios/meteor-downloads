@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<addons>
+<addon id="repository.papermeteorstudios" name="Paper Meteor Studios Repository" version="1.0.0" provider-name="Paper Meteor Studios">
+  <extension point="xbmc.addon.repository">
+    <dir minversion="19.0.0">
+      <info>https://papermeteorstudios.github.io/meteor-downloads/addons.xml</info>
+      <checksum>https://papermeteorstudios.github.io/meteor-downloads/addons.xml.checksum</checksum>
+      <datadir>https://papermeteorstudios.github.io/meteor-downloads/packages/</datadir>
+      <hashes>false</hashes>
+    </dir>
+  </extension>
+  <extension point="xbmc.addon.metadata">
+    <summary lang="en_GB">Meteor device-test updates</summary>
+    <description lang="en_GB">Opt-in preview repository for the Meteor entertainment dashboard. Publishes device-test releases, not third-party add-ons.</description>
+    <platform>all</platform>
+    <license>Proprietary</license>
+  </extension>
+</addon>
+<addon id="script.meteor.tv" name="Meteor" version="0.3.3" provider-name="Meteor">
+  <requires><import addon="xbmc.python" version="3.0.0"/></requires>
+  <extension point="xbmc.python.script" library="main.py"><provides>executable</provides></extension>
+  <extension point="xbmc.service" library="service.py" start="login"/>
+  <extension point="xbmc.addon.metadata">
+    <summary lang="en_GB">Remote-first entertainment dashboard</summary>
+    <description lang="en_GB">First-use preview: local library dashboard, My List and installed add-on shortcuts.</description>
+    <platform>all</platform>
+    <license>Proprietary development preview</license>
+  </extension>
+</addon>
+</addons>

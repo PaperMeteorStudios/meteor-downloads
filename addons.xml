@@ -16,7 +16,7 @@
     <license>Proprietary</license>
   </extension>
 </addon>
-<addon id="script.meteor.tv" name="Meteor" version="0.3.8" provider-name="Meteor">
+<addon id="script.meteor.tv" name="Meteor" version="0.3.9" provider-name="Meteor">
   <requires><import addon="xbmc.python" version="3.0.0"/></requires>
   <extension point="xbmc.python.script" library="main.py"><provides>executable</provides></extension>
   <extension point="xbmc.service" library="service.py" start="login"/>

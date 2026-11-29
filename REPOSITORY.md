@@ -1,6 +1,6 @@
 # Native Kodi repository updates
 
-This repository is an opt-in device-test channel for Meteor, currently version 0.3.5. The private development repository remains private. Only Paper Meteor Studios packages are published.
+This repository is an opt-in device-test channel for Meteor, currently version 0.3.6. The private development repository remains private. Only Paper Meteor Studios packages are published.
 
 ## One-time installation
 
@@ -17,3 +17,6 @@ Removed the directory minimum version restriction: Kodi's repository implementat
 
 ## 1.0.2 connection workaround
 Kodi logged failed checksum reads on Pages even though Windows curl returned HTTP 200. Switch to raw.githubusercontent.com and a conventional MD5 index filename. No TLS verification settings are weakened. Root cause and Kodi runtime acceptance remain unverified. Install 1.0.2 over 1.0.1; no profile changes required.
+
+### Adopting the repository
+For a ZIP-installed Meteor 0.3.5, refresh the Paper Meteor Studios Repository, then select Meteor's Versions entry and explicitly install 0.3.6 from Paper Meteor Studios Repository, rather than a ZIP. Verify automatic updates are enabled. Do not delete the profile or uninstall as a first troubleshooting step.

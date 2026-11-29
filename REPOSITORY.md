@@ -1,6 +1,6 @@
 # Native Kodi repository updates
 
-This repository is an opt-in device-test channel for Meteor, currently version 0.4.1. The private development repository remains private. Only Paper Meteor Studios packages are published.
+This repository is an opt-in device-test channel for Meteor, currently version 0.4.2. The private development repository remains private. Only Paper Meteor Studios packages are published.
 
 ## One-time installation
 

@@ -16,7 +16,7 @@
       <license>Proprietary</license>
     </extension>
   </addon>
-  <addon id="script.meteor.tv" name="Meteor" version="0.4.8" provider-name="Meteor">
+  <addon id="script.meteor.tv" name="Meteor" version="0.4.9" provider-name="Meteor">
     <requires>
       <import addon="xbmc.python" version="3.0.0" />
     </requires>
@@ -26,7 +26,7 @@
     <extension point="xbmc.service" library="service.py" start="login" />
     <extension point="xbmc.addon.metadata">
       <summary lang="en_GB">Remote-first entertainment dashboard</summary>
-      <description lang="en_GB">Device-test preview: cinematic TV series collections, episode progress and genre browsing.</description>
+      <description lang="en_GB">Device-test preview: clean browsing footer and incremental expanded movie and TV catalog.</description>
       <platform>all</platform>
       <license>Proprietary development preview</license>
     </extension>
